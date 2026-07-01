@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6a0108/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛說滿願子經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T02/T02n0108.xml
+    old_id: T02n0108
+hash: sha256:7d9c572aef19ecb1d5c024b07367266481813417b20f607d1fb033fc45a75efe
