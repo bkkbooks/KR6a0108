@@ -28,9 +28,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6a0108_000.yaml, hash: 'sha256:7d9c572aef19ecb1d5c024b07367266481813417b20f607d1fb033fc45a75efe'}
-  - {seq: 1, filename: KR6a0108_001.yaml, hash: 'sha256:03d1db31ed6692f60f7e2ffe5ac4eff293188f4874332a069281b117ddaa9be3'}
+  - {seq: 1, filename: KR6a0108_001.yaml, hash: 'sha256:b39ebedf49882c1adfcfc3d8327cc9aaa6dce34d3ba6b553101fed189f9115ac'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6a0108_001.markers.yaml, hash: 'sha256:c07dcc571e58ebe559c1e71dbd782e62a7d1612847d87e91d6fb467d4c146aa8'}
+  - {seq: 0, role: markers, filename: assets/KR6a0108_000.markers.yaml, hash: 'sha256:80c2177494858c3c0111e1a43eb8fece8044b42947ab8461e35fe37dc4e13493'}
+  - {seq: 1, role: markers, filename: assets/KR6a0108_001.markers.yaml, hash: 'sha256:6cf384ebf8feb739f6c505e465c909aae26d8cc9900ff1879eed811fcd8bfb56'}
 table_of_contents:
 - ref:
     seq: 1
@@ -42,7 +43,4 @@ table_of_contents:
   label: 佛說滿願子經
   type: juan
   level: 1
-hash: sha256:0962c50eb49b3c4293962e250941f91a9c7beef2e6f61e85ccf1130adc81aed9
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:f53ad3ba3fca173356c536f5edf49a4290e4b322241377ad668ad9cacfa724da
