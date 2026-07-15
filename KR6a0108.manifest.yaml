@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6a0108/v1
 canonical_location: https://kanripo.org/bkk/KR6a0108/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 佛說滿願子經
   identifiers:
@@ -28,10 +28,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6a0108_000.yaml, hash: 'sha256:7d9c572aef19ecb1d5c024b07367266481813417b20f607d1fb033fc45a75efe'}
-  - {seq: 1, filename: KR6a0108_001.yaml, hash: 'sha256:b39ebedf49882c1adfcfc3d8327cc9aaa6dce34d3ba6b553101fed189f9115ac'}
+  - {seq: 1, filename: KR6a0108_001.yaml, hash: 'sha256:4159b5391f3db44b350b35f0944afb1be398ed71030175f3a54b71519321caf6'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6a0108_000.markers.yaml, hash: 'sha256:80c2177494858c3c0111e1a43eb8fece8044b42947ab8461e35fe37dc4e13493'}
-  - {seq: 1, role: markers, filename: assets/KR6a0108_001.markers.yaml, hash: 'sha256:6cf384ebf8feb739f6c505e465c909aae26d8cc9900ff1879eed811fcd8bfb56'}
+  - {seq: 1, role: markers, filename: assets/KR6a0108_001.markers.yaml, hash: 'sha256:51514dc26a8999053126cc347f2018e4a286de48fc191fcb029db2efe0b6a11d'}
 table_of_contents:
 - ref:
     seq: 1
@@ -43,4 +43,7 @@ table_of_contents:
   label: 佛說滿願子經
   type: juan
   level: 1
-hash: sha256:f53ad3ba3fca173356c536f5edf49a4290e4b322241377ad668ad9cacfa724da
+hash: sha256:bcd5ac1c9ab9ee4edea4ddda3c51390d4ca219cd200a3df4a1e83c7c3c73b649
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
